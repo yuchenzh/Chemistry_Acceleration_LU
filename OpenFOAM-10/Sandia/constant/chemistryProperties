@@ -42,6 +42,66 @@ importantSpecies
     O2              ;
 }
 
+// tabulation
+// {
+//     method          ISAT;
+//     log             on;
+//     printProportion off;
+//     tolerance       3e-3;
+//     scaleFactor
+//     {
+//         otherSpecies 1;
+//         Temperature  1000;
+//         Pressure     1e15;
+//         deltaT       1e-6;
+//         H2           3.245e-03;
+//         H            2.258e-04;
+//         O            1.764e-03;
+//         O2           2.300e-01;
+//         OH           3.952e-03;
+//         H2O          1.193e-01;
+//         HO2          1.457e-04;
+//         H2O2         6.357e-05;
+//         C            1.730e-06;
+//         CH           1.146e-06;
+//         CH2          1.302e-05;
+//         CH2(S)       8.099e-07;
+//         CH3          9.645e-04;
+//         CH4          1.561e-01;
+//         CO           5.043e-02;
+//         CO2          1.162e-01;
+//         HCO          1.014e-05;
+//         CH2O         9.947e-04;
+//         CH2OH        1.990e-06;
+//         CH3O         1.382e-05;
+//         CH3OH        1.128e-04;
+//         C2H          1.040e-06;
+//         C2H2         2.971e-03;
+//         C2H3         1.139e-05;
+//         C2H4         2.702e-03;
+//         C2H5         1.657e-05;
+//         C2H6         1.921e-03;
+//         HCCO         3.035e-05;
+//         CH2CO        5.975e-04;
+//         HCCOH        9.065e-06;
+//         N2           7.700e-01;
+//         C3H7         5.261e-08;
+//         C3H8         3.031e-05;
+//         CH2CHO       1.378e-06;
+//         CH3CHO       3.538e-05;
+//     }
+//     maxNLeafs       5000;
+//     chPMaxLifeTime  1000;
+//     maxGrowth       100;
+//     checkEntireTreeInterval 500;
+//     maxDepthFactor  2;
+//     minBalanceThreshold 30;
+//     MRURetrieve     false;
+//     maxMRUSize      0;
+//     growPoints      true;
+//     maxNumNewDim    10;
+// }
+
 CCM
 {
     // Initialization mode (manual or default)

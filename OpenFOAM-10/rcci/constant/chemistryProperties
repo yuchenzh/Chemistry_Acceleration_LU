@@ -44,6 +44,100 @@ CCM
     optimizedODE         true;
 }
 
+// tabulation
+// {
+//     method          ISAT;
+//     log             on;
+//     printProportion off;
+//     tolerance       3e-3;
+//     scaleFactor
+//     {
+//         otherSpecies 1;
+//         Temperature  1000;
+//         Pressure     1e15;
+//         deltaT       1e-6;
+//         O2           2.042e-01;
+//         OH           2.920e-03;
+//         H2O          2.117e-01;
+//         N2           7.700e-01;
+//         HO2          8.932e-04;
+//         H            2.400e-05;
+//         H2           1.260e-02;
+//         O            1.102e-04;
+//         H2O2         1.259e-02;
+//         CO           9.826e-02;
+//         CO2          4.807e-02;
+//         CH2O         1.935e-02;
+//         HCO          1.284e-05;
+//         CH3OH        3.975e-03;
+//         CH2OH        7.504e-06;
+//         CH3O         3.900e-05;
+//         CH3O2        2.875e-03;
+//         CH4          2.173e-02;
+//         CH3          1.261e-04;
+//         CH2          1.854e-06;
+//         CH2(S)       9.624e-08;
+//         C2H6         1.746e-02;
+//         C2H5O2       1.467e-03;
+//         C2H5         6.284e-04;
+//         C2H4         6.805e-02;
+//         C2H3         1.117e-05;
+//         C2H2         2.605e-02;
+//         CH2CHO       6.529e-04;
+//         CH2CO        1.815e-02;
+//         HCCO         1.506e-05;
+//         NC3H7        3.328e-04;
+//         C3H6         2.652e-02;
+//         C3H5-A       1.257e-03;
+//         C3H5O        6.605e-07;
+//         C3H4-A       1.490e-03;
+//         NC3H7O2      2.466e-03;
+//         C2H3CHO      1.557e-02;
+//         C7H16        5.000e-01;
+//         C7H15        1.015e-02;
+//         C7H15O2      1.883e-02;
+//         C7H14OOH     8.165e-05;
+//         C7H14        1.400e-01;
+//         C7H14OOHO2   1.545e-03;
+//         NC7KET       4.514e-02;
+//         C7H14O       2.117e-02;
+//         NC3H7CHO     2.097e-02;
+//         NC3H7CO      2.602e-06;
+//         NO           6.232e-03;
+//         N2O          6.348e-03;
+//         NO2          3.697e-03;
+//         HNO          2.710e-04;
+//         HNO2         8.844e-04;
+//         HONO         5.606e-03;
+//         HONO2        4.243e-04;
+//         N2H2         2.577e-04;
+//         H2NN         1.043e-05;
+//         NH2OH        9.892e-05;
+//         HNOH         2.421e-05;
+//         NH3          1.302e-01;
+//         N2H4         1.411e-04;
+//         N            1.241e-05;
+//         NO3          3.646e-07;
+//         NH           8.012e-05;
+//         NNH          2.321e-06;
+//         NH2          8.461e-04;
+//         H2NO         7.870e-04;
+//         N2H3         5.536e-06;
+//     }
+//     maxNLeafs       5000;
+//     chPMaxLifeTime  1000;
+//     maxGrowth       100;
+//     checkEntireTreeInterval 500;
+//     maxDepthFactor  2;
+//     minBalanceThreshold 30;
+//     MRURetrieve     false;
+//     maxMRUSize      0;
+//     growPoints      true;
+//     maxNumNewDim    10;
+// }
+
+
+
 #include "reactions"
 
 // ************************************************************************* //
